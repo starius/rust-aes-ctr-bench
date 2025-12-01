@@ -8,6 +8,6 @@ codegen-units = 1
 lto = "thin"
 
 [dependencies]
-aes = "0.8"
-ctr = "0.9"
+aes = "0.9.0-rc.2"
+ctr = "0.10.0-rc.2"
 rand = "0.8"
