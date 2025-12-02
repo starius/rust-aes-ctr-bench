@@ -5,8 +5,7 @@ version = 4
 [[package]]
 name = "aes"
 version = "0.9.0-rc.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd9e1c818b25efb32214df89b0ec22f01aa397aaeb718d1022bf0635a3bfd1a8"
+source = "git+https://github.com/starius/block-ciphers.git?branch=speedup#224ec51bb51da3ed2ae5dcfe876264f6351a0f9f"
 dependencies = [
  "cfg-if",
  "cipher",

@@ -21,6 +21,9 @@
           src = ./.;
           cargoLock = {
             lockFile = ./Cargo.lock;
+            outputHashes = {
+              "aes-0.9.0-rc.2" = "sha256-zHzDD72p/uqx0w3uaqQPpRD6g8yNFW5uQ7i2DYXRZss=";
+            };
           };
           # Strip tests for speed; this crate is just a small tool.
           doCheck = false;

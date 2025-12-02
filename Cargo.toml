@@ -8,6 +8,6 @@ codegen-units = 1
 lto = "thin"
 
 [dependencies]
-aes = "0.9.0-rc.2"
+aes = { git = "https://github.com/starius/block-ciphers.git", branch = "speedup" }
 ctr = "0.10.0-rc.2"
 rand = "0.8"
